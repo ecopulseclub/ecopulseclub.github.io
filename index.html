@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EcoPulse Club</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7ed;color:#103e34;font:16px Arial,sans-serif}header,footer,section{padding:0 6vw}header,footer,nav,.brand{display:flex;align-items:center;justify-content:space-between;gap:2vw}header{height:84px}.brand{font-size:23px;font-weight:bold;letter-spacing:-1px;gap:8px}a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button,.cta{background:#103e34;color:white;border:0;border-radius:40px;padding:13px 21px}nav a:hover,footer a:hover{text-decoration:underline}main{position:relative;isolation:isolate;background:#dceee3;overflow:hidden;padding:8vw 6vw 12vw}main svg{position:absolute;bottom:0;right:0;width:100%;z-index:-1}small{font:bold 12px monospace;letter-spacing:2px;text-transform:uppercase}h1,h2{font:normal 8vw/.95 Georgia;letter-spacing:-.065em;margin:26px 0}em{color:#207458}p{line-height:1.6;max-width:440px}main p{width:35vw;font-size:18px}.cta{display:inline-block;margin-top:15px;padding:17px 26px}.cta:hover,button:hover{background:#286752}section{padding-block:75px}h2{font-size:clamp(40px,5vw,84px)}details{border-top:1px solid #a7b8a8;padding:24px 0}summary{cursor:pointer;list-style:none;font-size:clamp(20px,2.2vw,36px)}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right}details[open] summary:after{content:'−'}b{font:14px monospace;margin-right:4vw}details p{max-width:690px}footer{padding-block:30px;background:#103e34;color:white}html:lang(zh) h1{font:bold 6vw/1.25 sans-serif;letter-spacing:0}html:lang(zh) h2{letter-spacing:0}
+@media(max-width:760px){main{padding:50px 6vw 62vw}main svg{width:130%}main p{width:100%;font-size:16px}h1{font-size:14vw}html:lang(zh) h1{font-size:11vw}header{height:68px}nav a{display:none}section{padding-block:46px}small{font-size:10px}button{padding:10px 15px}}
+
+header{height:96px}.brand img{height:88px}main{padding:7vw 6vw 14vw}h1{font-size:6.6vw}section{scroll-margin-top:10px}#about{display:grid;grid-template-columns:38% 1fr;gap:5vw}#about p{max-width:670px;font-size:18px;margin:0 0 1em}#about img{width:min(230px,75%)}#team{background:#e3efe6}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:32px}article{max-width:580px}#people article{display:flex;align-items:center;gap:24px}h3{font-size:24px;margin:10px 0}.portrait{width:clamp(90px,11vw,160px);aspect-ratio:1;object-fit:cover;border-radius:50%;background:#155846;color:#fff;display:grid;place-items:center;font:38px Georgia;flex:none}.gallery{display:flex;overflow:auto;gap:10px;scroll-snap-type:x mandatory}.gallery img{width:90%;flex:none;aspect-ratio:4/3;object-fit:cover;scroll-snap-align:start;border-radius:16px}.gallery img:only-child{width:100%}article{overflow-wrap:anywhere;min-width:0}#news>p{border-top:1px solid #aac2b6;padding:25px 0;max-width:none}
+@media(max-width:760px){header{height:76px;padding:0 4vw}.brand img{height:64px}nav{gap:3vw;font-size:13px}nav a{display:block}button{padding:9px}main{padding:46px 6vw 62vw}h1{font-size:12vw}#about{display:block}#about img{display:none}#about p{font-size:16px}#people article{gap:16px}h3{font-size:20px}}
+#people article{display:block;text-align:center}
+#people .frame{width:100%;max-width:246px;aspect-ratio:3/4;margin:auto;overflow:hidden;border-radius:140px 140px 20px 20px;background:#155846}
+#people .portrait{width:100%;height:100%;border-radius:0;object-fit:cover}
+#people img[src="frank.jpg"]{transform:scale(3.45) translate(14.5%,13.5%)}
+#people strong{font-size:16px;color:#206654;font-weight:500}
+#people h3{margin:22px 0 8px;font-size:clamp(17px,2vw,25px);letter-spacing:-.04em}
+#people{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1400px;margin-top:32px}
+#people article{display:grid;grid-template-columns:34% 1fr;align-items:center;text-align:left;gap:16px;background:#f8f7ed;border-radius:20px;padding:16px}
+#people .frame{border-radius:12px}
+#people img[src="frank.jpg"]{transform:scale(2.35) translate(14.5%,11%)}
+#people h3{margin:0 0 8px;font-size:clamp(17px,1.45vw,23px)}
+#people strong{font-size:15px}
+@media(max-width:1100px){#people{grid-template-columns:1fr;max-width:620px}#people article{grid-template-columns:clamp(90px,26vw,138px) 1fr}#people h3{font-size:clamp(17px,4vw,22px)}}footer{flex-wrap:wrap;row-gap:16px}footer a[href^="tel"]{white-space:nowrap}@media(max-width:680px){footer a[href^="tel"]{order:1;width:100%}}
+#join{background:#103e34;color:#fffdf2;display:grid;grid-template-columns:1fr 1.2fr;gap:4vw;align-items:center}
+#join small,#join a:not(.cta){color:#c5eba6}#join p{max-width:540px}#join .cta{background:#d4f6aa;color:#103e34}#join video{width:100%;aspect-ratio:16/9;border-radius:14px;display:block}#join aside{font-size:13px;line-height:1.6;margin-top:12px}#join aside a{text-decoration:underline}
+@media(max-width:900px){#join{grid-template-columns:1fr}#join p{max-width:none}}
+@media(max-width:460px){header{height:auto;flex-direction:column;padding-bottom:16px}nav{width:100%;justify-content:space-between;gap:4px}}
+</style>
+<header id="top"><a class="brand" href="#top"><img src="logo.png" alt="EcoPulse"></a><nav><a href="#about" data-cn="简介">About</a><a href="#team" data-cn="成员">Team</a><a href="#activities" data-cn="活动">Activities</a><a href="#join" data-cn="加入我们">Join Us</a><button data-cn="English">中文</button></nav></header>
+<main>
+<svg viewBox="0 0 1440 740" aria-hidden="true">
+<defs><g id="fir"><path d="M0 0L-13 40L-7 38L-20 67L-12 64L-26 96L-3 92V111H3V92L26 96L12 64L20 67L7 38L13 40Z"/></g><filter id="grain"><feTurbulence baseFrequency=".48" numOctaves="3" stitchTiles="stitch"/></filter></defs>
+<circle cx="1080" cy="221" r="145" fill="#ffca70"/>
+<path fill="#9cc9b4" d="M440 518L805 284L870 313L1030 180L1160 291L1300 156L1440 230V620H440Z"/>
+<path fill="#fff7d9" d="M938 257L1030 180L1116 253L1049 222L1032 241L1011 216Z"/>
+<path fill="#579d89" d="M550 548L835 358L941 402L1230 253L1440 378V620H550Z"/>
+<path fill="#2d7967" d="M702 552Q1140 441 1440 220V590Z"/>
+<path fill="#91d5c3" d="M510 498H1440V740H410Z"/>
+<path fill="#fff1b9" d="M922 508H1110L972 516L1091 523L865 532L1022 540L752 557L959 539L834 530L993 520Z"/>
+<path fill="#438961" d="M0 658Q330 633 635 485Q760 435 966 508Q665 534 850 571L0 740Z"/>
+<g id="trees"></g>
+<path fill="#185843" d="M0 639Q280 721 572 572Q704 515 916 582Q570 606 470 740H0Z"/>
+<path fill="#103f36" d="M1440 487Q978 478 1189 546Q1330 582 937 632Q723 665 626 740H1440Z"/>
+<g id="front"></g>
+<path stroke="#173f36" stroke-width="3" fill="none" d="M800 192q16 -4 26 9q5 -15 24 -18M876 148q11 0 18 7q5 -10 17 -10M849 226q10 -2 17 6q4 -9 14 -11"/>
+<rect width="100%" height="100%" filter="url(#grain)" opacity=".105"/></svg>
+<small data-cn="环境科学社团">Environmental Science Club</small>
+
+<h1 data-cn="微小行动，<br><em>深远影响。</em>">Small Actions,<br><em>Lasting Impact.</em></h1>
+<a class="cta" href="#about" data-cn="认识 EcoPulse　↓">Discover EcoPulse　↓</a></main>
+<section id="about"><div><small data-cn="关于我们">About us</small><h2>EcoPulse</h2><img src="logo.png" alt="EcoPulse · A Student Academy"></div><div>
+<p data-cn="EcoPulse 是由 Alison (Ziqi) Ji 带领的环境科学社团。我们通过科学研究、环境教育和社区参与，致力于保护地球。">EcoPulse is an environmental science club led by Alison (Ziqi) Ji, dedicated to protecting our planet through scientific research, environmental education, and community engagement.</p>
+<p data-cn="我们相信，好奇心、协作和再微小不过的行动，都能成为环境改变的起点。">We believe that meaningful environmental change begins with curiosity, collaboration, and even the smallest actions.</p>
+<p data-cn="通过水质监测、环境研究、可持续发展项目和社区志愿服务等实践，我们希望激励同学们探索人类与自然的紧密联系，把科学知识转化为切实的环保行动。">Through hands-on activities such as water quality monitoring, environmental research, sustainability initiatives, and community volunteering, we aim to inspire students to explore the close relationship between humanity and nature and transform scientific knowledge into meaningful environmental action.</p>
+<p data-cn="除了提高环保意识，我们还致力于通过科学探究与实际行动，为环境问题寻找切实可行的解决方案。">Our mission goes beyond raising environmental awareness. We strive to explore practical solutions to environmental challenges through scientific investigation and real-world action.</p>
+<p><em data-cn="让科学推动改变，让每一次行动都为更可持续的未来贡献力量。">Let science drive change, and let every action contribute to a more sustainable future.</em></p></div><video controls playsinline preload="none" poster="cover.jpg" aria-label="EcoPulse — Small Actions, Lasting Impact" src="EcoPulse.mp4" style="display:block;width:100%;aspect-ratio:1280/676;grid-column:1/-1;border-radius:18px;background:#103e34"></video></section>
+<section id="team"><small>EcoPulse / 01</small><h2 data-cn="社团成员">Meet the team</h2><div class="grid" id="people"></div></section>
+<section id="activities"><small>EcoPulse / 02</small><h2 data-cn="活动记录">Club activities</h2><div class="grid" id="news"></div></section>
+<section id="join"><div><small data-cn="EcoPulse / 首批成员招募">EcoPulse / Founding members</small>
+<h2 data-cn="加入我们">Join us</h2>
+<p data-cn="世界气象组织确认，2015 至 2025 年是截至 2025 年全球有记录以来最热的 11 年。再看看脚下，校园里的塑料瓶和零食包装，雨后会流向哪里？">The World Meteorological Organization confirmed that 2015–2025 were the 11 warmest years on record through 2025. Closer to home, where do discarded bottles and snack wrappers go when it rains?</p>
+<p data-cn="我们还在筹备第一次活动。想和我们一起绘制校园垃圾分布图、统计最常见的塑料垃圾，或选一个水质监测点吗？无需研究经验，带着你的问题来就好。">We’re planning our first activity. Help us map litter on campus, count the most common types of plastic waste, or choose a water testing site. No research experience needed. Bring a question you’d like to explore.</p>
+<a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSeHUfsWNWXeuzsGJj3QTkoIDwpPgf4c8ZMj3nHt780CbRWGDw/viewform" target="_blank" rel="noopener noreferrer" data-cn="填写报名表 ↗">Sign up ↗</a></div>
+<div><video controls playsinline preload="none" poster="join.jpg" src="join.mp4" aria-label="EcoPulse • Join us"></video>
+<aside><span data-cn="15 秒短片 · 2020 年加州野火烟雾影像">15 sec · California wildfire smoke, 2020</span> · <a href="https://science.nasa.gov/earth/earth-observatory/smoke-blows-over-the-pacific-147213/">NASA Earth Observatory / Joshua Stevens</a> · <a href="https://public.wmo.int/media/press-release/wmo-confirms-2025-was-one-of-warmest-years-record" data-cn="世界气象组织气温数据">WMO temperature data</a> · <a href="https://commons.wikimedia.org/wiki/File:Marine_debris_and_plastic_waste_on_beach.jpg" data-cn="海滩垃圾照片（CC0）">Beach litter photo (CC0)</a></aside></div></section>
+<script src="content.js"></script>
+<footer>EcoPulse Club <a href="#join" data-cn="加入我们">Join us</a><a href="#top" data-cn="回到顶部 ↑">Back to top ↑</a></footer>
+<script>
+function forest(id,x,y,n,size,color,slope){
+let html=''
+for(let i=0;i<n;i++){
+let s=size*(.38+.62*Math.abs(Math.sin(i*87.3+2)))
+html+='<use href="#fir" fill="'+color+'" transform="translate('+(x+i*14)+' '+(y+i*slope-106*s)+') scale('+s+')"/>'
+}
+document.getElementById(id).insertAdjacentHTML('beforeend',html)
+}
+forest('trees',670,486,15,.72,'#438961',.8)
+forest('trees',1090,523,27,1.5,'#185843',-2)
+forest('front',1210,630,19,2.8,'#103f36',-3)
+forest('front',510,641,17,1.05,'#185843',-3)
+forest('front',1090,710,27,2,'#103f36',-3)
+function add(parent,tag,value,cls){
+ const el=document.createElement(tag)
+ el.textContent=value||''
+ el.className=cls||''
+ parent.append(el)
+ return el
+}
+function render(){
+ const cn=document.documentElement.lang==='zh'
+ const people=document.getElementById('people'),news=document.getElementById('news')
+ people.replaceChildren()
+ news.replaceChildren()
+ for(const m of members){
+ const card=add(people,'article')
+ const pic=add(add(card,'div','','frame'),m.photo?'img':'div',m.photo?'':m.name.split(' ').map(x=>x[0]).filter(x=>x!=='(').join('').slice(0,2),'portrait')
+ if(m.photo){pic.src=m.photo;pic.alt=m.name
+ }
+ const info=add(card,'div')
+ add(info,'h3',m.name)
+ add(info,'strong',cn&&m.roleCN||m.role)
+ if(m.bio||m.bioCN)add(info,'p',cn&&m.bioCN||m.bio||m.bioCN)
+ }
+ if(!activities.length)add(news,'p',cn?'活动照片和故事将在这里更新。':'Photos and stories from our activities will appear here.')
+ for(const item of activities){
+ const card=add(news,'article'),title=cn&&item.titleCN||item.title
+ const gallery=add(card,'div','','gallery')
+ for(const src of item.photos||[]){
+ const img=add(gallery,'img')
+ img.src=src;img.alt=title;img.loading='lazy'
+ }
+ add(card,'p',item.date)
+ add(card,'h3',title)
+ add(card,'p',cn&&item.textCN||item.text)
+ }
+}
+render()
+document.querySelector('button').onclick=()=>{
+document.documentElement.lang=document.documentElement.lang==='en'?'zh':'en'
+document.querySelectorAll('[data-cn]').forEach(el=>{let old=el.innerHTML;el.innerHTML=el.dataset.cn;el.dataset.cn=old})
+render()
+}
+</script></html>
