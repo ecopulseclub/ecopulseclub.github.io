@@ -33,6 +33,18 @@ header{height:96px}.brand img{height:88px}main{padding:7vw 6vw 14vw}h1{font-size
 #branches h3{margin:0 0 10px}
 #people img[src="cathy.jpg"]{transform:scale(1.65) translate(-17%,-16%)}
 @media(max-width:680px){#branches{grid-template-columns:1fr;gap:20px}#chapters>p{font-size:16px}nav{gap:7px;flex-wrap:wrap}header{height:auto;flex-direction:column;padding-bottom:12px}}
+#join .actions{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap;margin-top:24px}
+#join .actions .cta{margin:0}
+#join #gifts{font:bold clamp(15px,1.25vw,18px) Arial;color:#d4f6aa;text-decoration:underline;text-underline-offset:6px;padding:10px 0}
+#gifts:after{content:" ↗"}
+#kit{width:min(90vw,760px,94vh);border:0;padding:0;background:#f8f7ed;color:#103e34;border-radius:18px;max-height:92dvh}
+#kit::backdrop{background:#031b16b8}
+#kit img{display:block;width:100%}
+#kit button{position:absolute;right:12px;top:12px;background:#fff;color:#103e34;width:40px;height:40px;font:26px/1 Arial;padding:0}
+#kit article{padding:22px 5% 26px}
+#kit h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.035em;margin:0 0 14px}
+#kit p{max-width:none;margin:8px 0 0;line-height:1.45}
+body:has(dialog[open]){overflow:hidden}
 </style>
 <header id="top"><a class="brand" href="#top"><img src="logo.png" alt="EcoPulse"></a><nav><a href="#about" data-cn="简介">About</a><a href="#chapters" data-cn="分社">Chapters</a><a href="#team" data-cn="成员">Team</a><a href="#activities" data-cn="活动">Activities</a><a href="#join" data-cn="加入我们">Join Us</a><button data-cn="English">中文</button></nav></header>
 <main>
@@ -78,10 +90,16 @@ header{height:96px}.brand img{height:88px}main{padding:7vw 6vw 14vw}h1{font-size
 <h2 data-cn="加入我们">Join us</h2>
 <p data-cn="世界气象组织确认，2015 至 2025 年是截至 2025 年全球有记录以来最热的 11 年。再看看脚下，校园里的塑料瓶和零食包装，雨后会流向哪里？">The World Meteorological Organization confirmed that 2015–2025 were the 11 warmest years on record through 2025. Closer to home, where do discarded bottles and snack wrappers go when it rains?</p>
 <p data-cn="我们还在筹备第一次活动。想和我们一起绘制校园垃圾分布图、统计最常见的塑料垃圾，或选一个水质监测点吗？无需研究经验，带着你的问题来就好。">We’re planning our first activity. Help us map litter on campus, count the most common types of plastic waste, or choose a water testing site. No research experience needed. Bring a question you’d like to explore.</p>
-<a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSeHUfsWNWXeuzsGJj3QTkoIDwpPgf4c8ZMj3nHt780CbRWGDw/viewform" target="_blank" rel="noopener noreferrer" data-cn="填写报名表 ↗">Sign up ↗</a></div>
+<div class="actions"><a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSeHUfsWNWXeuzsGJj3QTkoIDwpPgf4c8ZMj3nHt780CbRWGDw/viewform" target="_blank" rel="noopener noreferrer" data-cn="填写报名表 ↗">Sign up ↗</a><a id="gifts" href="#kit" aria-haspopup="dialog" data-cn="给你准备了一份小礼物 🎁">A little something for you 🎁</a></div></div>
 <div><video controls playsinline preload="none" poster="join.jpg" src="join.mp4" aria-label="EcoPulse • Join us"></video>
 <aside><span data-cn="15 秒短片 · 2020 年加州野火烟雾影像">15 sec · California wildfire smoke, 2020</span> · <a href="https://science.nasa.gov/earth/earth-observatory/smoke-blows-over-the-pacific-147213/">NASA Earth Observatory / Joshua Stevens</a> · <a href="https://public.wmo.int/media/press-release/wmo-confirms-2025-was-one-of-warmest-years-record" data-cn="世界气象组织气温数据">WMO temperature data</a> · <a href="https://commons.wikimedia.org/wiki/File:Marine_debris_and_plastic_waste_on_beach.jpg" data-cn="海滩垃圾照片（CC0）">Beach litter photo (CC0)</a></aside></div></section>
 <script src="content.js"></script>
+<dialog id="kit" aria-labelledby="giftTitle"><form method="dialog"><button aria-label="Close / 关闭">×</button></form><img src="welcome.png" alt="EcoPulse club T-shirt, cap and teddy bear on a classroom table"><article><h2 id="giftTitle" data-cn="你的入社礼">Your welcome kit</h2><p data-cn="加入 EcoPulse，就能免费领取白色队服、刺绣队帽和一只穿戴同款队服队帽的泰迪熊。">Every new member gets all three for free — a white EcoPulse T-shirt, an embroidered cap and a teddy bear wearing both.</p><p><strong data-cn="每次参加社团活动，都须穿着白色 EcoPulse 队服。">Your white EcoPulse T-shirt is required at every club activity.</strong></p></article></dialog>
+<script>
+const kitDialog=document.getElementById('kit')
+document.getElementById('gifts').onclick=e=>{e.preventDefault();kitDialog.showModal()}
+kitDialog.onclick=e=>{if(e.target===kitDialog)kitDialog.close()}
+</script>
 <footer>EcoPulse Club <a href="#join" data-cn="加入我们">Join us</a><a href="#top" data-cn="回到顶部 ↑">Back to top ↑</a></footer>
 <script>
 function forest(id,x,y,n,size,color,slope){
