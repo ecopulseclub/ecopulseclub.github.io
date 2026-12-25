@@ -8,7 +8,8 @@ header{height:96px}.brand img{height:88px}main{padding:7vw 6vw 14vw}h1{font-size
 #people article{display:block;text-align:center}
 #people .frame{width:100%;max-width:246px;aspect-ratio:3/4;margin:auto;overflow:hidden;border-radius:140px 140px 20px 20px;background:#155846}
 #people .portrait{width:100%;height:100%;border-radius:0;object-fit:cover}
-#people img[src^="alison.jpg"]{object-position:50% 0;transform:scale(1.09);transform-origin:42% top}
+#people .frame:has(img[src^="alison.jpg"]){aspect-ratio:1080/1531}
+#people img[src^="alison.jpg"]{object-fit:contain;aspect-ratio:1080/1531}
 #people img[src="frank.jpg"]{transform:scale(3.45) translate(14.5%,13.5%)}
 #people strong{font-size:16px;color:#206654;font-weight:500}
 #people h3{margin:22px 0 8px;font-size:clamp(17px,2vw,25px);letter-spacing:-.04em}
@@ -136,7 +137,7 @@ function render(){
  for(const m of members){
  const card=add(people,'article')
  const pic=add(add(card,'div','','frame'),m.photo?'img':'div',m.photo?'':m.name.split(' ').map(x=>x[0]).filter(x=>x!=='(').join('').slice(0,2),'portrait')
- if(m.photo){pic.src=m.photo==='alison.jpg'?'alison.jpg?v=9568':m.photo;pic.alt=m.name
+ if(m.photo){pic.src=m.photo==='alison.jpg'?'alison.jpg?v=original9568':m.photo;pic.alt=m.name
  }
  const info=add(card,'div')
  add(info,'h3',m.name)
