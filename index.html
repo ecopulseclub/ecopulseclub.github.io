@@ -22,8 +22,19 @@ header{height:96px}.brand img{height:88px}main{padding:7vw 6vw 14vw}h1{font-size
 #join small,#join a:not(.cta){color:#c5eba6}#join p{max-width:540px}#join .cta{background:#d4f6aa;color:#103e34}#join video{width:100%;aspect-ratio:16/9;border-radius:14px;display:block}#join aside{font-size:13px;line-height:1.6;margin-top:12px}#join aside a{text-decoration:underline}
 @media(max-width:900px){#join{grid-template-columns:1fr}#join p{max-width:none}}
 @media(max-width:460px){header{height:auto;flex-direction:column;padding-bottom:16px}nav{width:100%;justify-content:space-between;gap:4px}}
+
+#chapters{padding-top:10px}
+#chapters>p{max-width:780px;font-size:18px}
+#pacific{display:block;width:100%;border-radius:20px;background:#e2f1eb url(pacific.svg) center/100% 100%;margin:34px 0 22px}
+#branches{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+#branches article{border-left:3px solid #138276;padding-left:18px}
+#branches article:last-child{border-color:#b36826}
+#branches p{margin:5px 0}
+#branches h3{margin:0 0 10px}
+#people img[src="cathy.jpg"]{transform:scale(1.65) translate(-17%,-16%)}
+@media(max-width:680px){#branches{grid-template-columns:1fr;gap:20px}#chapters>p{font-size:16px}nav{gap:7px;flex-wrap:wrap}header{height:auto;flex-direction:column;padding-bottom:12px}}
 </style>
-<header id="top"><a class="brand" href="#top"><img src="logo.png" alt="EcoPulse"></a><nav><a href="#about" data-cn="简介">About</a><a href="#team" data-cn="成员">Team</a><a href="#activities" data-cn="活动">Activities</a><a href="#join" data-cn="加入我们">Join Us</a><button data-cn="English">中文</button></nav></header>
+<header id="top"><a class="brand" href="#top"><img src="logo.png" alt="EcoPulse"></a><nav><a href="#about" data-cn="简介">About</a><a href="#chapters" data-cn="分社">Chapters</a><a href="#team" data-cn="成员">Team</a><a href="#activities" data-cn="活动">Activities</a><a href="#join" data-cn="加入我们">Join Us</a><button data-cn="English">中文</button></nav></header>
 <main>
 <svg viewBox="0 0 1440 740" aria-hidden="true">
 <defs><g id="fir"><path d="M0 0L-13 40L-7 38L-20 67L-12 64L-26 96L-3 92V111H3V92L26 96L12 64L20 67L7 38L13 40Z"/></g><filter id="grain"><feTurbulence baseFrequency=".48" numOctaves="3" stitchTiles="stitch"/></filter></defs>
@@ -51,6 +62,16 @@ header{height:96px}.brand img{height:88px}main{padding:7vw 6vw 14vw}h1{font-size
 <p data-cn="通过水质监测、环境研究、可持续发展项目和社区志愿服务等实践，我们希望激励同学们探索人类与自然的紧密联系，把科学知识转化为切实的环保行动。">Through hands-on activities such as water quality monitoring, environmental research, sustainability initiatives, and community volunteering, we aim to inspire students to explore the close relationship between humanity and nature and transform scientific knowledge into meaningful environmental action.</p>
 <p data-cn="除了提高环保意识，我们还致力于通过科学探究与实际行动，为环境问题寻找切实可行的解决方案。">Our mission goes beyond raising environmental awareness. We strive to explore practical solutions to environmental challenges through scientific investigation and real-world action.</p>
 <p><em data-cn="让科学推动改变，让每一次行动都为更可持续的未来贡献力量。">Let science drive change, and let every action contribute to a more sustainable future.</em></p></div><video controls playsinline preload="none" poster="cover.jpg" aria-label="EcoPulse — Small Actions, Lasting Impact" src="EcoPulse.mp4" style="display:block;width:100%;aspect-ratio:1280/676;grid-column:1/-1;border-radius:18px;background:#103e34"></video></section>
+<section id="chapters"><small data-cn="总社与分社">Our chapters</small>
+<h2 data-cn="跨越太平洋的 EcoPulse">EcoPulse across the Pacific</h2>
+<p data-cn="EcoPulse 总社设在美国，中国分社位于北京，由 Olivia 带领。我们希望两地的同学从身边的水域出发，交流观察记录，一起探索水质与当地环境的关系。">EcoPulse is headquartered in the United States. Olivia leads our China chapter in Beijing. We want students on both sides of the Pacific to compare notes on local waterways and explore what shapes water quality in each community.</p>
+<svg id="pacific" role="img" aria-label="China chapter connected across the Pacific to U.S. headquarters · 中国分社与美国总社示意图" viewBox="0 0 1200 480">
+<path d="M282 205 Q620 -20 996 216" fill="none" stroke="#165c4a" stroke-dasharray="10 9" stroke-width="4"/>
+<g stroke="white" stroke-width="5"><circle cx="282" cy="205" r="15" fill="#138276"/><circle cx="996" cy="216" r="15" fill="#b36826"/></g>
+<g text-anchor="middle" font-family="Arial,sans-serif" font-size="35" font-weight="bold" fill="#103e34" stroke="#f8f7ed" stroke-width="8" paint-order="stroke"><text x="282" y="269" data-cn="北京">Beijing</text><text x="996" y="280" data-cn="美国总社">U.S. HQ</text></g>
+<text x="617" y="320" text-anchor="middle" font-size="26" font-style="italic" fill="#387665" data-cn="太 平 洋">Pacific Ocean</text></svg>
+<div id="branches"><article><h3 data-cn="中国分社">China chapter</h3><p data-cn="RDFZ Xishan School · 北京">RDFZ Xishan School · Beijing</p><p data-cn="分社社长 · Olivia (Yiran) Wang">President · Olivia (Yiran) Wang</p></article>
+<article><h3 data-cn="美国总社">U.S. headquarters</h3><p>AStudent Academy</p><p data-cn="创始人兼总社社长 · Alison (Ziqi) Ji">Founder & President · Alison (Ziqi) Ji</p></article></div></section>
 <section id="team"><small>EcoPulse / 01</small><h2 data-cn="社团成员">Meet the team</h2><div class="grid" id="people"></div></section>
 <section id="activities"><small>EcoPulse / 02</small><h2 data-cn="活动记录">Club activities</h2><div class="grid" id="news"></div></section>
 <section id="join"><div><small data-cn="EcoPulse / 首批成员招募">EcoPulse / Founding members</small>
