@@ -8,6 +8,7 @@ header{height:96px}.brand img{height:88px}main{padding:7vw 6vw 14vw}h1{font-size
 #people article{display:block;text-align:center}
 #people .frame{width:100%;max-width:246px;aspect-ratio:3/4;margin:auto;overflow:hidden;border-radius:140px 140px 20px 20px;background:#155846}
 #people .portrait{width:100%;height:100%;border-radius:0;object-fit:cover}
+#people img[src="jasmine.jpg"]{object-position:center top}
 #people .frame:has(img[src^="alison.jpg"]){aspect-ratio:272/324}
 #people img[src^="alison.jpg"]{object-fit:cover;object-position:center top;aspect-ratio:272/324}
 #people img[src="frank.jpg"]{transform:scale(3.45) translate(14.5%,13.5%)}
@@ -52,6 +53,7 @@ body:has(dialog[open]){overflow:hidden}
 #people .chapter:before{content:"";width:8px;height:8px;border-radius:50%;background:#b36826;flex:none}
 #people .CN:before{background:#138276}
 @media(min-width:1101px){#people article:last-child:nth-child(3n+1){grid-column:2}}
+@media(min-width:1101px){#people article:nth-last-child(2):nth-child(3n+1),#people article:last-child:nth-child(3n+2){position:relative;left:calc(50% + 9px)}}
 </style>
 <header id="top"><a class="brand" href="#top"><img src="logo.png" alt="EcoPulse"></a><nav><a href="#about" data-cn="简介">About</a><a href="#chapters" data-cn="分社">Chapters</a><a href="#team" data-cn="成员">Team</a><a href="#activities" data-cn="活动">Activities</a><a href="#join" data-cn="加入我们">Join Us</a><button data-cn="English">中文</button></nav></header>
 <main>
@@ -100,7 +102,7 @@ body:has(dialog[open]){overflow:hidden}
 <div class="actions"><a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSeHUfsWNWXeuzsGJj3QTkoIDwpPgf4c8ZMj3nHt780CbRWGDw/viewform" target="_blank" rel="noopener noreferrer" data-cn="填写报名表 ↗">Sign up ↗</a><a id="gifts" href="#kit" aria-haspopup="dialog" data-cn="给你准备了一份小礼物 🎁">A little something for you 🎁</a></div></div>
 <div><video controls playsinline preload="none" poster="join.jpg" src="join.mp4" aria-label="EcoPulse • Join us"></video>
 <aside><span data-cn="15 秒短片 · 2020 年加州野火烟雾影像">15 sec · California wildfire smoke, 2020</span> · <a href="https://science.nasa.gov/earth/earth-observatory/smoke-blows-over-the-pacific-147213/">NASA Earth Observatory / Joshua Stevens</a> · <a href="https://public.wmo.int/media/press-release/wmo-confirms-2025-was-one-of-warmest-years-record" data-cn="世界气象组织气温数据">WMO temperature data</a> · <a href="https://commons.wikimedia.org/wiki/File:Marine_debris_and_plastic_waste_on_beach.jpg" data-cn="海滩垃圾照片（CC0）">Beach litter photo (CC0)</a></aside></div></section>
-<script src="content.js?v=team7vp"></script>
+<script src="content.js?v=team8"></script>
 <dialog id="kit" aria-labelledby="giftTitle"><form method="dialog"><button aria-label="Close / 关闭">×</button></form><img src="welcome.png" alt="EcoPulse club T-shirt, cap and teddy bear on a classroom table"><article><h2 id="giftTitle" data-cn="你的入社礼">Your welcome kit</h2><p data-cn="加入 EcoPulse，就能免费领取白色队服、刺绣队帽和一只穿戴同款队服队帽的泰迪熊。">Every new member gets all three for free — a white EcoPulse T-shirt, an embroidered cap and a teddy bear wearing both.</p><p><strong data-cn="每次参加社团活动，都须穿着白色 EcoPulse 队服。">Your white EcoPulse T-shirt is required at every club activity.</strong></p></article></dialog>
 <script>
 const kitDialog=document.getElementById('kit')

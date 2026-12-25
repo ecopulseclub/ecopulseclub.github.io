@@ -7,6 +7,7 @@ const members = [
   {name:"Mercy Shao", role:"Member", roleCN:"社员", chapter:"US", photo:"mercy.jpg", bio:"", bioCN:""},
   {name:"Cathy (Cunyue) Cai", role:"Member", roleCN:"社员", chapter:"CN", photo:"cathy.jpg", bio:"", bioCN:""},
   {name:"Lemi Wu", role:"Member", roleCN:"社员", chapter:"US", photo:"lemi.jpg", bio:"", bioCN:""},
+  {name:"Jasmine Liu", role:"Member", roleCN:"社员", chapter:"US", photo:"jasmine.jpg", bio:"", bioCN:""},
 ]
 
 // 最新活动放在最上面。复制下方示例行，去掉开头的 // 即可启用。
