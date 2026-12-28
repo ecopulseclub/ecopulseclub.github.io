@@ -11,6 +11,7 @@ const members = [
   {name:"Pengyun Ding", role:"Member", roleCN:"社员", chapter:"CN", photo:"ding.jpg", bio:"", bioCN:""},
   {name:"Aurora (Xiaoman) Hu", nameCN:"Aurora（胡小曼）", role:"Member", roleCN:"社员", chapter:"US", photo:"aurora.jpg", bio:"", bioCN:""},
   {name:"Sophia (Yunqi) Zhao", role:"Member", roleCN:"社员", chapter:"US", photo:"sophia.jpg", bio:"", bioCN:""},
+  {name:"Falcon (Siyuan) Ding", nameCN:"Falcon（丁思源）", role:"Member", roleCN:"社员", chapter:"CN", photo:"falcon.jpg", bio:"", bioCN:""},
 ]
 
 // 最新活动放在最上面。复制下方示例行，去掉开头的 // 即可启用。
